@@ -12,6 +12,13 @@ CCN网络，用一些简单Social方法.
 ### takeaways：
 "Latency and Network Trafﬁc Trade-off" 我们能做的latency，比他们优秀多了。可以用他们类似的指标，来做network-benefit的统计。
 
+## Juncheng Yang, Anirudh Sabnis, Daniel S. Berger, K. V. Rashmi, Ramesh K. Sitaraman. C2DN: How to Harness Erasure Codes at the Edge for Efficient Content Delivery. Proc. of NSDI'22.
+### notes:
+CDN依旧存在2个问题：1.尽管有了CDN replication，但是cluster内部replication之间并不会同步cache内容，仍会出现content只存在单个节点的情况，进而留有单点故障的隐患2. 同时replication cluster会存在热区问题，导致cluster内部的server的write/read load不均衡
+用纠删码解决问题1，用负载均衡解决问题2。
+### takeaways:
+可以参考他们的负载均衡的方法（网络流）
+
 # OSN
 
 ## Mathieu, B., Truong, P., You, W., & Peltier, J. F. (2012). Information-centric networking: A natural design for social network applications. IEEE Communications Magazine, 50(7), 44-51.
