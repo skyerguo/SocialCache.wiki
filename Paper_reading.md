@@ -51,6 +51,10 @@ Yichuan Wang, Xin Liu, David Chu, Yunxin Liu. EarlyBird: Mobile Prefetching of S
 "内容应保存在靠近对其感兴趣的用户的服务器内，以尽量减少对网络流量的影响"。这句话引用很好用。
 3.1节的地理位置建图。
 
+## Hu, H., Wen, Y., Chua, T. S., Huang, J., Zhu, W., & Li, X. (2015). Joint content replication and request routing for social video distribution over cloud CDN: A community clustering method. IEEE transactions on circuits and systems for video technology, 26(7), 1320-1333.
+### notes
+### takeaways
+
 # Others_Related
 
 ## Wang, C., Zhu, H., & Yang, B. (2021). Composite behavioral modeling for identity theft detection in online social networks. IEEE Transactions on Computational Social Systems.
