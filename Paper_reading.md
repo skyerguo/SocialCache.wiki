@@ -1,37 +1,48 @@
 # CDN and Caching
 
 ## Bernardini, C., Silverston, T., & Festor, O. (2014, June). Socially-aware caching strategy for content centric networking. In 2014 IFIP Networking Conference (pp. 1-9). IEEE.
-### notes：
+### notes
 CCN网络，用一些简单Social方法.
-### takeaways：
+### takeaways
 这篇文章的simulation和OSN的假设，能用来做较大的参考，直接用一个用户行为（我们也可以用这个）的分布，以及访问的概率来做simulation
 
 ## Zhou, K., Sun, S., Wang, H., Huang, P., He, X., Lan, R., ... & Yang, T. (2019). Improving cache performance for large-scale photo stores via heuristic prefetching scheme. IEEE Transactions on Parallel and Distributed Systems, 30(9), 2033-2045.
-### notes：
+### notes
 用qq空间照片序列做预加载。
-### takeaways：
+### takeaways
 "Latency and Network Trafﬁc Trade-off" 我们能做的latency，比他们优秀多了。可以用他们类似的指标，来做network-benefit的统计。
 
 ## Juncheng Yang, Anirudh Sabnis, Daniel S. Berger, K. V. Rashmi, Ramesh K. Sitaraman. C2DN: How to Harness Erasure Codes at the Edge for Efficient Content Delivery. Proc. of NSDI'22.
-### notes:
+### notes
 CDN依旧存在2个问题：1.尽管有了CDN replication，但是cluster内部replication之间并不会同步cache内容，仍会出现content只存在单个节点的情况，进而留有单点故障的隐患2. 同时replication cluster会存在热区问题，导致cluster内部的server的write/read load不均衡
 用纠删码解决问题1，用负载均衡解决问题2。
-### takeaways:
+### takeaways
 可以参考他们的负载均衡的方法（网络流）
+
+## Wang, Z., Zhu, W., Chen, M., Sun, L., & Yang, S. (2014). CPCDN: Content delivery powered by context and user intelligence. IEEE Transactions on Multimedia, 17(1), 92-103.
+### notes
+根据用户的数据情况，做CDN分发。主要考虑用户个人的信息。
+### takeaways
+可以参考一下他们提取了哪些用户参数，包括如何定义一个图片。
 
 # OSN
 
 ## Mathieu, B., Truong, P., You, W., & Peltier, J. F. (2012). Information-centric networking: A natural design for social network applications. IEEE Communications Magazine, 50(7), 44-51.
-### notes: 
+### notes
 OSN+ICN。感觉就很没有实用价值，得颠覆路由器的路由逻辑
-### takeaways: 
+### takeaways
 新推文发给所有follower
 
 ## Wu, C., Chen, X., Zhu, W., & Zhang, Y. (2017). Socially-driven learning-based prefetching in mobile online social networks. IEEE/ACM Transactions on Networking, 25(4), 2320-2333.
-### note: 
+### notes
 用户朋友关系预测预加载，减少延迟。同时允许放云上训练
-### takeaways: 
+### takeaways
 只看媒体数据。文本数据不需要prefetch
+
+Yichuan Wang, Xin Liu, David Chu, Yunxin Liu. EarlyBird: Mobile Prefetching of Social Network Feeds via Content Preference Mining and Usage Pattern Analysis. Proc. of MobiHoc'15.
+### note
+
+### takeaways
 
 # Others_Related
 
