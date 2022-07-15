@@ -19,12 +19,6 @@ CDN依旧存在2个问题：1.尽管有了CDN replication，但是cluster内部r
 ### takeaways
 可以参考他们的负载均衡的方法（网络流）
 
-## Wang, Z., Zhu, W., Chen, M., Sun, L., & Yang, S. (2014). CPCDN: Content delivery powered by context and user intelligence. IEEE Transactions on Multimedia, 17(1), 92-103.
-### notes
-根据用户的数据情况，做CDN分发。主要考虑用户个人的信息。
-### takeaways
-可以参考一下他们提取了哪些用户参数，包括如何定义一个图片。
-
 # OSN
 
 ## Mathieu, B., Truong, P., You, W., & Peltier, J. F. (2012). Information-centric networking: A natural design for social network applications. IEEE Communications Magazine, 50(7), 44-51.
@@ -43,6 +37,19 @@ Yichuan Wang, Xin Liu, David Chu, Yunxin Liu. EarlyBird: Mobile Prefetching of S
 ### note
 
 ### takeaways
+
+## Wang, Z., Zhu, W., Chen, M., Sun, L., & Yang, S. (2014). CPCDN: Content delivery powered by context and user intelligence. IEEE Transactions on Multimedia, 17(1), 92-103.
+### notes
+根据用户的数据情况，做CDN分发。主要考虑用户个人的信息。
+### takeaways
+可以参考一下他们提取了哪些用户参数，包括如何定义一个图片。
+
+## Salvatore Scellato, Cecilia Mascolo, Mirco Musolesi, Jon Crowcroft. Track Globally, Deliver Locally: Improving Content Delivery Networks by Tracking Geographic Social Cascades. Proc. of WWW'11.
+### notes
+使用理论social cascade，根据Twitter数据集中的地理位置建图。通过预测cascade，提前为可能地点附近的CDN预先cache
+### takeaways
+"内容应保存在靠近对其感兴趣的用户的服务器内，以尽量减少对网络流量的影响"。这句话引用很好用。
+3.1节的地理位置建图。
 
 # Others_Related
 
