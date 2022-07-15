@@ -1,7 +1,7 @@
 # CDN and Caching
 
 ## Bernardini, C., Silverston, T., & Festor, O. (2014, June). Socially-aware caching strategy for content centric networking. In 2014 IFIP Networking Conference (pp. 1-9). IEEE.
-### notes：CCN网络。
+### notes：CCN网络，用一些简单Social方法。
 
 # OSN
 
