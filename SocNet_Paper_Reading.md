@@ -33,7 +33,7 @@ OSN+ICN。感觉就很没有实用价值，得颠覆路由器的路由逻辑
 ### takeaways
 只看媒体数据。文本数据不需要prefetch
 
-Yichuan Wang, Xin Liu, David Chu, Yunxin Liu. EarlyBird: Mobile Prefetching of Social Network Feeds via Content Preference Mining and Usage Pattern Analysis. Proc. of MobiHoc'15.
+## Yichuan Wang, Xin Liu, David Chu, Yunxin Liu. EarlyBird: Mobile Prefetching of Social Network Feeds via Content Preference Mining and Usage Pattern Analysis. Proc. of MobiHoc'15.
 ### note
 
 ### takeaways
