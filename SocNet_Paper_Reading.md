@@ -40,9 +40,10 @@ Yichuan Wang, Xin Liu, David Chu, Yunxin Liu. EarlyBird: Mobile Prefetching of S
 
 ## Wang, Z., Zhu, W., Chen, M., Sun, L., & Yang, S. (2014). CPCDN: Content delivery powered by context and user intelligence. IEEE Transactions on Multimedia, 17(1), 92-103.
 ### notes
-根据用户的数据情况，做CDN分发。主要考虑用户个人的信息。
+这篇文章的主要方法是，利用社会信息知道人群的聚类特征，然后根据聚类特征设置CDN server，并向他们推送信息。更多的考虑了HTTP的加载结构，不同种类的请求（网页，视频流等），以及服务器排队问题。
+我们的优势：CDN架构更现实，有考虑到上传问题，实验更真实，有考虑地理位置。同时我们考虑了用户隐私，不需要知道他们的传输内容的实际信息，不需要文本信息。
 ### takeaways
-可以参考一下他们提取了哪些用户参数，包括如何定义一个图片。
+可以借鉴的地方：CPCDN的产生原理（大公司倾向用自己的CDN），用户访问的短效率性，主动推送。用户访问的延迟和内容差异很大。
 
 ## Salvatore Scellato, Cecilia Mascolo, Mirco Musolesi, Jon Crowcroft. Track Globally, Deliver Locally: Improving Content Delivery Networks by Tracking Geographic Social Cascades. Proc. of WWW'11.
 ### notes
