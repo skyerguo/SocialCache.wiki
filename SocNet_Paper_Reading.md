@@ -19,6 +19,12 @@ CDN依旧存在2个问题：1.尽管有了CDN replication，但是cluster内部r
 ### takeaways
 可以参考他们的负载均衡的方法（网络流）
 
+## Abdorasoul Ghasemi and Amirhosein Ahmadia. Cache management in content delivery networks using the metadata of online social networks. IEEE CC'22.
+### notes
+预测一个文件的访问间隔，在短期预计还有访问的时候留存。用SIR模型预测影响力，用来计算留存间隔。LRU-social，其他都用LRU的方法（详细就是Alg. 1，3.2和3.3章节）
+### takeaways
+我们能赢的地方：数据集很小（4000个点+20000条边的Twitter，4000个点+80000条边的FaceBook）。生成方式很随机，比较弱。社交关系用的SIR模型比较简单，没有考虑图片的大小带来的流量问题。
+
 # OSN
 
 ## Mathieu, B., Truong, P., You, W., & Peltier, J. F. (2012). Information-centric networking: A natural design for social network applications. IEEE Communications Magazine, 50(7), 44-51.
