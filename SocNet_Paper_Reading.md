@@ -67,3 +67,14 @@ OSN+ICN。感觉就很没有实用价值，得颠覆路由器的路由逻辑
 ## Wang, C., Zhu, H., & Yang, B. (2021). Composite behavioral modeling for identity theft detection in online social networks. IEEE Transactions on Computational Social Systems.
 ### notes:
 ### takeaways: 
+
+## Zhi Wang, Baochun Li, Lifeng Sun, Wenwu Zhu, and Shiqiang Yang. Dispersing Instant Social Video Service Across Multiple Clouds. IEEE Transactions on Parallel and Distributed Systems 27, 3: 735–747. 2016.
+### notes:
+
+- 文章认为对于instant video content（例如抖音），由于不同视频平台有可能托管在不同云服务商，而同时不同平台之间又会由于用户行为（例如从抖音分享到微信）而进行数据交互，所以基于多平台的video数据托管优化也是一个很重要的话题。而其中最重要的困难就是，不同云平台之间数据传输数据的成本太高。
+- 该文章寻求设计一种基于社交图分区的多云托管策略，该策略将用户的云提供商偏好、用户之间的内容传播以及跨云提供商之间的复制成本共同考虑在内。
+  - 需要两部分数据： 
+    - (1) 社交传播信息，用来做社交网络分区以及内容如何通过社交关系进行传播
+    - (2) 云服务器信息，包括云服务器的位置和ISP，服务器和用户之间的关系，以及这些云服务器的资源价格
+  - 具体方案：实施多云托管策略，将用户划分到不同的云提供商，这样用户可以接收到流媒体质量好的视频，同时将整体内容复制成本降到最低。他们战略性地确定哪些用户应该由哪个云提供商托管，这样 不仅可以满足用户的云提供商偏好，还可以降低跨云内容复制的成本。
+### takeaways: 
