@@ -7,6 +7,9 @@ CCN网络，用一些简单Social方法.
 ### takeaways
 这篇文章的simulation和OSN的假设，能用来做较大的参考，直接用一个用户行为（我们也可以用这个）的分布，以及访问的概率来做simulation
 
+### related work
+基于OSN方法对CCN缓存策略的研究例如[ref],提出了一个考虑社交信息的新颖的缓存策略，该缓存策略提高重量级用户的权重，并将其产生的内容主动缓存在cache中。
+
 ## Improving cache performance for large-scale photo stores via heuristic prefetching scheme
 Zhou, K., Sun, S., Wang, H., Huang, P., He, X., Lan, R., ... & Yang, T. (2019). Improving cache performance for large-scale photo stores via heuristic prefetching scheme. IEEE Transactions on Parallel and Distributed Systems, 30(9), 2033-2045.
 ### notes
