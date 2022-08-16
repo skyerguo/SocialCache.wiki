@@ -32,6 +32,9 @@ Abdorasoul Ghasemi and Amirhosein Ahmadia. Cache management in content delivery 
 ### takeaways
 我们能赢的地方：数据集很小（4000个点+20000条边的Twitter，4000个点+80000条边的FaceBook）。生成方式很随机，比较弱。社交关系用的SIR模型比较简单，没有考虑图片的大小带来的流量问题。
 
+### related work
+[ref]中的作者将CDN和OSN视为一个多层网络，基于SIR传播模型来预测OSN中每个用户的平均传播能力，并利用用户的平均传播能力来预测来自该用户的连续社交请求的时间模式，以改进底层缓存管理机制。
+
 # OSN
 
 ## Information-centric networking: A natural design for social network applications
