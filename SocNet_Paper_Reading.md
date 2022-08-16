@@ -75,6 +75,13 @@ Hu, H., Wen, Y., Chua, T. S., Huang, J., Zhu, W., & Li, X. (2015). Joint content
 ### notes
 ### takeaways
 
+## Fabrício Benevenuto, Tiago Rodrigues, Meeyoung Cha, Virgilio Almeida.Characterizing user behavior in online social networks.IMC, 09.
+
+### note
+### takeaways
+### related work
+这篇文章对典型的OSN网络（Orkut，MySpace，Hi5， LinkedIn）中的用户点击流数据进行分析，揭示了社交网络工作负载的关键特征，例如人们连接到社交网络的频率和时长，以及用户在这些网站上进行的活动的类型和顺序。
+
 # Others_Related
 
 ## Composite behavioral modeling for identity theft detection in online social network
