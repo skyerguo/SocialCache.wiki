@@ -17,6 +17,9 @@ Zhou, K., Sun, S., Wang, H., Huang, P., He, X., Lan, R., ... & Yang, T. (2019). 
 ### takeaways
 "Latency and Network Trafﬁc Trade-off" 我们能做的latency，比他们优秀多了。可以用他们类似的指标，来做network-benefit的统计。
 
+### related work
+QQPhoto at Tencent Inc. is the photo service factory that supports the popular instant message QQ application in  China. Through the analysis on it's workload, Zhou et al. unveil that even advanced caching algorithms' actual performance in the case of QQPhoto is only slightly better than the baseline. Therefore, in [Ref3] they propose to incorporate a prefetcher in the cache stack based on their observed immediacy feature that is unique to the QQPhoto workload. The evaluation results show that with appropriate prefetching, the cache hit ratio can be improved by up to 7.4%. 
+
 ## C2DN: How to Harness Erasure Codes at the Edge for Efficient Content Delivery
 Juncheng Yang, Anirudh Sabnis, Daniel S. Berger, K. V. Rashmi, Ramesh K. Sitaraman. C2DN: How to Harness Erasure Codes at the Edge for Efficient Content Delivery. Proc. of NSDI'22.
 ### notes
