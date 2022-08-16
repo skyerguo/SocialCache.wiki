@@ -76,6 +76,9 @@ Salvatore Scellato, Cecilia Mascolo, Mirco Musolesi, Jon Crowcroft. Track Global
 "内容应保存在靠近对其感兴趣的用户的服务器内，以尽量减少对网络流量的影响"。这句话引用很好用。
 3.1节的地理位置建图。
 
+### related work
+In [Ref], Scellato et al. showed how to improve the cache performance of CDN by extracting the geo-social information of users from OSN.Based on the fact that social cascades can propagate in a geographically limited area, they can discern whether an item is spreading loaclly or globally, which can be used by cache replacement policies to ensure that content relevant to a cascade is kept close to the users who may be interested in it.
+
 ## Joint content replication and request routing for social video distribution over cloud CDN: A community clustering method
 Hu, H., Wen, Y., Chua, T. S., Huang, J., Zhu, W., & Li, X. (2015). Joint content replication and request routing for social video distribution over cloud CDN: A community clustering method. IEEE transactions on circuits and systems for video technology, 26(7), 1320-1333.
 ### notes
@@ -86,7 +89,7 @@ Hu, H., Wen, Y., Chua, T. S., Huang, J., Zhu, W., & Li, X. (2015). Joint content
 ### note
 ### takeaways
 ### related work
- Benevenuto等人对典型的OSN网络（Orkut，MySpace，Hi5， LinkedIn）中的用户点击流数据进行分析，揭示了社交网络工作负载的关键特征，例如人们连接到社交网络的频率和时长，以及用户在这些网站上进行的活动的类型和顺序[ref]。
+In their paper [Ref], Benevenuto et al. analyzed user click-stream data extracted from typical OSN networks (Orkut, MySpace, Hi5, LinkedIn) and revealed key characteristics of OSN workloads, such as how often and for how long people connect to social networks, the type and sequence of activities that users perform on these sites.
 
 # Others_Related
 
